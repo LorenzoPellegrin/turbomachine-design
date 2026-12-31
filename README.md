@@ -2,7 +2,7 @@
 
 Course project "Progettazione Fluidodinamica delle Turbomacchine", University of Ferrara (May 2025). Tools: XFOIL, ANSYS CFX.
 
-**Presentation (in Italian): [Pellegrin_Progettazione_Fluidodinamica_Turbomacchine.pdf](Pellegrin_Progettazione_Fluidodinamica_Turbomacchine.pdf)**
+**Presentation (in Italian)**
 
 ## Contents
 1. **Airfoil analysis with XFOIL**: NACA 23018 profile, potential and viscous analysis, effect of angle of attack, Reynolds and Mach number on lift and drag, comparison with wind tunnel data
