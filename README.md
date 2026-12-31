@@ -1,20 +1,10 @@
-# Design of a Turbomachine and Operational Analysis
+# Fluid Dynamic Design of Turbomachines
 
-Academic project, University of Ferrara (2025). Tools: SolidWorks, Ansys.
+Course project "Progettazione Fluidodinamica delle Turbomacchine", University of Ferrara (May 2025). Tools: XFOIL, ANSYS CFX.
 
-## Goal
-Design the components of a turbomachine from externally defined requirements and verify the design.
-
-## Approach
-- Components designed in SolidWorks: impeller, casing and shaft
-- Finite element analysis in Ansys to evaluate the completeness of the design and the operating conditions of the machine
+**Presentation (in Italian): [Pellegrin_Progettazione_Fluidodinamica_Turbomacchine.pdf](Pellegrin_Progettazione_Fluidodinamica_Turbomacchine.pdf)**
 
 ## Contents
-- `images/`: renders and FEM result plots  <!-- TODO add images -->
-- `report/`: short PDF summary  <!-- TODO optional -->
-
-## Results
-<!-- TODO: add stress/displacement plots and a few lines of comment -->
-
-## Notes
-CAD and Ansys project files are not included. <!-- TODO: check course restrictions before publishing anything beyond images -->
+1. **Airfoil analysis with XFOIL**: NACA 23018 profile, potential and viscous analysis, effect of angle of attack, Reynolds and Mach number on lift and drag, comparison with wind tunnel data
+2. **Planar cascade (ANSYS CFX)**: grid independence study on three meshes (Grid Convergence Index below 5%), comparison between the design condition and an off-design condition at 100 degrees incidence
+3. **Centrifugal fan (CFD)**: performance curves, validation of the one-dimensional design (deviations below 10%) and off-design operation at 6350 rpm using similarity laws
